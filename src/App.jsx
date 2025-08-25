@@ -9,25 +9,25 @@ import { useState } from 'react';
 // selecciono imagenes para, al darle click, me muestre la frase
 
 const phraseH = [
-	{ author: 'Batman', src: 'src/assets/img/Heroes/img_Batman.jpg' },
-	{ author: 'Superman', src: 'src/assets/img/Heroes/img_Superman.jpg' },
-	{ author: 'Ironman', src: 'src/assets/img/Heroes/img_Iroman.jpg' },
+	{ author: 'Batman', src: '/img/Heroes/img_Batman.jpg' },
+	{ author: 'Superman', src: '/img/Heroes/img_Superman.jpg' },
+	{ author: 'Ironman', src: '/img/Heroes/img_Iroman.jpg' },
 	{
 		author: 'Spiderman',
-		src: 'src/assets/img/Heroes/img_Spiderman.jpg',
+		src: '/img/Heroes/img_Spiderman.jpg',
 	},
-	{ author: 'Thor', src: 'src/assets/img/Heroes/img_Thor.jpg' },
+	{ author: 'Thor', src: '/img/Heroes/img_Thor.jpg' },
 ];
 
 const phraseV = [
-	{ author: 'El Joker', src: 'src/assets/img/Villanos/img_Joker.jpg' },
+	{ author: 'El Joker', src: '/img/Villanos/img_Joker.jpg' },
 	{
 		author: 'Lex Luthor',
-		src: 'src/assets/img/Villanos/img_LexLuthor.jpg',
+		src: '/img/Villanos/img_LexLuthor.jpg',
 	},
-	{ author: 'Thanos', src: 'src/assets/img/Villanos/img_Thanos.jpg' },
-	{ author: 'Duende Verde', src: 'src/assets/img/Villanos/img_DV.jpg' },
-	{ author: 'Loki', src: 'src/assets/img/Villanos/img_Loki.jpg' },
+	{ author: 'Thanos', src: '/img/Villanos/img_thanos.jpg' },
+	{ author: 'Duende Verde', src: '/img/Villanos/img_DV.jpg' },
+	{ author: 'Loki', src: '/img/Villanos/img_Loki.jpg' },
 ];
 
 function App() {
