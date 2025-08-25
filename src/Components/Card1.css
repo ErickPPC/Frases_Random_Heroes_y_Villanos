@@ -1,0 +1,38 @@
+.card1-container {
+	position: absolute;
+	background-color: #afccc2;
+	display: flex;
+	width: 300px;
+	z-index: 2;
+	top: 60%;
+	left: 50%;
+	transform: translateX(-50%);
+	opacity: 0.8;
+	border-radius: 10px;
+	box-shadow: 0 4px 8px #00000033;
+	font-family: 'Inter', sans-serif;
+	font-optical-sizing: auto;
+}
+
+.card1-phrase {
+	padding: 10px;
+	text-align: center;
+	margin: 0;
+}
+
+.card1-author {
+	margin-left: 30px;
+}
+
+.card1-button {
+	position: absolute;
+	width: 70px;
+	height: 20px;
+	top: 77%;
+	left: 66%;
+	border-radius: 12px;
+	box-shadow: 0 4px 8px black;
+	cursor: pointer;
+	font-family: 'Inter', sans-serif;
+	font-optical-sizing: auto;
+}

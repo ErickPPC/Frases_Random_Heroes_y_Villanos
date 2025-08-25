@@ -1,0 +1,45 @@
+*,
+*::before,
+*::after {
+	box-sizing: inherit;
+}
+
+body {
+	background-color: #333232;
+}
+
+.heroes-title {
+	color: #5478bb;
+	position: absolute;
+	z-index: 2;
+	left: 23%;
+	margin: 10px;
+	font-family: 'Inter', sans-serif;
+	font-optical-sizing: auto;
+	box-shadow: 0 5px 9px #000000;
+	border-radius: 12px;
+}
+
+.heroes-container {
+	display: flex;
+	height: 0;
+}
+
+.heroes-left {
+	width: 50vw;
+	height: 100vh;
+	overflow: hidden;
+	position: relative;
+}
+
+.heroes-image {
+	width: 100%;
+	height: 98%;
+	display: block;
+	z-index: 1;
+	cursor: pointer;
+	transition: transform 0.3s ease;
+	&:hover {
+		transform: scale(1.1);
+	}
+}
